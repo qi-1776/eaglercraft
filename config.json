@@ -1,0 +1,8 @@
+{
+  "serverName": "k1llerwhale_SMP",
+  "version": "eaglercraftx-1.12.2 (manual jar required)",
+  "gameMode": "survival",
+  "maxPlayers": 20,
+  "public": true,
+  "port": 443
+}

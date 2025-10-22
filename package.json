@@ -1,0 +1,15 @@
+{
+  "name": "k1llerwhale_smp",
+  "version": "1.0.0",
+  "description": "Placeholder Render template for EaglercraftX 1.12.2 server (k1llerwhale_SMP). Replace with official server jar per README.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
